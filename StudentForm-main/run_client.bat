@@ -1,0 +1,6 @@
+@echo off
+echo Compiling client...
+javac StudentClient.java
+
+echo Starting client...
+java StudentClient

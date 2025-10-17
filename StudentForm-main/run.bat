@@ -1,0 +1,9 @@
+@echo off
+echo Downloading PostgreSQL JDBC driver...
+curl -o postgresql-jdbc.jar https://repo1.maven.org/maven2/org/postgresql/postgresql/42.7.1/postgresql-42.7.1.jar
+
+echo Compiling...
+javac -cp postgresql-jdbc.jar StudentRegistrationForm.java
+
+echo Running application...
+java -cp ".;postgresql-jdbc.jar" StudentRegistrationForm
